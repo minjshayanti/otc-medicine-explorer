@@ -70,7 +70,7 @@ This illustrates both the usefulness and limitations of supervised text classifi
 - The held-out test set contains only 36 medicines.
 - Rare risk categories have limited evaluation support.
 - R07 Gastrointestinal had no positive reference examples.
-- Reference classifications were AI-assisted and human-verified.
+- Reference classifications were human predicted.
 - Exact duplicate warning texts were grouped, but near-duplicate texts may remain.
 - Performance on the 100 automatically classified medicines has not been independently measured.
 - Learned feature weights do not establish causal relationships.
