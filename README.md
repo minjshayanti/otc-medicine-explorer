@@ -21,7 +21,7 @@ The project investigates how human-designed classification systems, machine lear
 | Total medicines | 300 |
 | Therapeutic groups | 5 |
 | Medicines per group | 60 |
-| AI-assisted, human-verified reference classifications | 200 |
+| Human reference classifications | 200 |
 | Automatically classified medicines | 100 |
 
 ## Faceted Taxonomy
