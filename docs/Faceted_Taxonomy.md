@@ -290,7 +290,7 @@ The complete collection contains 158 products assigned to R09.
 
 Of these:
 
-- 101 are AI-assisted, human-verified classifications.
+- 101 are human classifications.
 - 57 are machine-predicted classifications.
 
 For reference classifications, R09 reflects the coding interpretation of the available warning text.
@@ -340,7 +340,7 @@ The taxonomy also depends on selected warning excerpts rather than complete medi
 
 The classification experiment introduces additional limitations:
 
-- Reference classifications were AI-assisted and human-verified.
+- Reference classifications were by human and the interpretations can vary.
 - The 100 machine-generated classifications remain independently unvalidated.
 - R07 had no positive training examples.
 - Rare categories have limited evaluation support.
