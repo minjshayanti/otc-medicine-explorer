@@ -34,8 +34,6 @@ The remaining 100 medicines were subsequently classified using the retrained mod
 
 ## Limitations
 
-Reference labels were AI-assisted and human-verified rather than independently hand-coded.
-
 The 100 machine-generated classifications have not been independently validated.
 
 The classifications represent selected warning excerpts and should not be interpreted as comprehensive medication safety assessments.
