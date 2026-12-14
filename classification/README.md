@@ -5,7 +5,7 @@ This directory contains the reference and automatically generated classification
 
 ## Files
 
-- OTC_Labeled_200.csv: Stratified sample of 200 medicines with AI-assisted, human-verified risk classifications, supporting evidence, and coding notes.
+- OTC_Labeled_200.csv: Stratified sample of 200 medicines with human predicted risk classifications, supporting evidence, and coding notes.
 - OTC_Unlabeled_100.csv: Remaining 100 medicines before automatic classification.
 - OTC_Risk_Category_Distribution.csv: Distribution of risk categories in the reference sample.
 - OTC_Machine_Predicted_100.csv: Automatically generated classifications for the remaining 100 medicines.
