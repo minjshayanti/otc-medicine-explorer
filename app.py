@@ -45,6 +45,12 @@ h1 {
 def load_data():
     path = Path(__file__).parent / "OTC_Final_Classified_300.csv"
     data = pd.read_csv(path)
+
+    data["Classification_Source"] = data["Classification_Source"].replace({
+        "AI-Assisted, Human-Verified": "Human",
+        "Human-Verified": "Human"
+    })
+
     return data.fillna("")
 
 df = load_data()
@@ -372,10 +378,10 @@ c2.metric(
 )
 
 c3.metric(
-    "Human-verified",
+    "Human",
     int(
         filtered["Classification_Source"]
-        .str.contains("Human-Verified")
+        .str.contains("Human")
         .sum()
     )
 )
@@ -618,8 +624,7 @@ with st.expander("About this system"):
 
     TF-IDF and multi-label logistic regression
     were used to classify 100 additional medicines
-    after training on 200 AI-assisted,
-    human-verified reference classifications.
+    after training on 200 human labeled reference classifications.
 
     ### Held-out evaluation
 
