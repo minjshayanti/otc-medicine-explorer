@@ -203,7 +203,7 @@ streamlit run app.py
 - The collection is not representative of the entire OTC medicine market.
 - Selected warning texts do not capture every documented medication risk.
 - Risk Not Specified indicates missing explicit adverse-outcome information, not medication safety.
-- Reference classifications were human predicted.
+- Reference classifications were reviewed by a human against the established classification codebook.
 - Machine-generated classifications may contain errors.
 - One risk category had no positive reference examples and could not be learned.
 - Classification performance is based on a small held-out sample.
